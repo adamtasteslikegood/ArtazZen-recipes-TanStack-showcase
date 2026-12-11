@@ -1,1 +1,1 @@
-This repository holds schemas, ADRs, and samples for the tasteslikegood.org recipe API and agent experience (id: dfd572).
+This repository holds schemas, ADRs, and samples for the tasteslikegood.org recipe API and agent experience (id: 7ad307).
